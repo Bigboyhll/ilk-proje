@@ -1,0 +1,14 @@
+C:\Users\Halil\ilk-proje\bin\Debug\net10.0\ilk-proje.exe
+C:\Users\Halil\ilk-proje\bin\Debug\net10.0\ilk-proje.deps.json
+C:\Users\Halil\ilk-proje\bin\Debug\net10.0\ilk-proje.runtimeconfig.json
+C:\Users\Halil\ilk-proje\bin\Debug\net10.0\ilk-proje.dll
+C:\Users\Halil\ilk-proje\bin\Debug\net10.0\ilk-proje.pdb
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ilk-proje.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ilk-proje.AssemblyInfoInputs.cache
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ilk-proje.AssemblyInfo.cs
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ilk-proje.csproj.CoreCompileInputs.cache
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ilk-proje.dll
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\refint\ilk-proje.dll
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ilk-proje.pdb
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ilk-proje.genruntimeconfig.cache
+C:\Users\Halil\ilk-proje\obj\Debug\net10.0\ref\ilk-proje.dll
